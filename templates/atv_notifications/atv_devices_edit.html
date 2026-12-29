@@ -39,13 +39,13 @@
 [#if ID!=""#]
  <div class="form-group">
   <label for="msg_title" class="col-lg-3 control-label">
-   Message title:
+   <#LANG_ATV_MESSAGE_TITLE#>:
   </label>
   <div class="col-lg-9"><input id="msg_title" name="msg_title" value="[#MSG_TITLE#]" type="text" class="form-control"></div>
  </div>
  <div class="form-group">
   <label for="msg_duration" class="col-lg-3 control-label">
-   Duration, seconds:
+   <#LANG_ATV_DURATION#>:
   </label>
   <div class="col-lg-9"><input id="msg_duration" name="msg_duration" value="[#MSG_DURATION#]" type="text" class="form-control"></div>
  </div>
@@ -55,11 +55,11 @@
   </label>
   <div class="col-lg-9">
    <select name="msg_position" id="msg_position" class="form-control">
-    <option value="0"[#if MSG_POSITION="0"#] selected[#endif#]>Bottom-Right</option>
-    <option value="1"[#if MSG_POSITION="1"#] selected[#endif#]>Bottom-Left</option>
-    <option value="2"[#if MSG_POSITION="2"#] selected[#endif#]>Top-Right</option>
-    <option value="3"[#if MSG_POSITION="3"#] selected[#endif#]>Top-Left</option>
-    <option value="4"[#if MSG_POSITION="4"#] selected[#endif#]>Center</option>
+    <option value="0"[#if MSG_POSITION="0"#] selected[#endif#]><#LANG_ATV_POSITION_BOTTOM_RIGHT#></option>
+    <option value="1"[#if MSG_POSITION="1"#] selected[#endif#]><#LANG_ATV_POSITION_BOTTOM_LEFT#></option>
+    <option value="2"[#if MSG_POSITION="2"#] selected[#endif#]><#LANG_ATV_POSITION_TOP_RIGHT#></option>
+    <option value="3"[#if MSG_POSITION="3"#] selected[#endif#]><#LANG_ATV_POSITION_TOP_LEFT#></option>
+    <option value="4"[#if MSG_POSITION="4"#] selected[#endif#]><#LANG_ATV_POSITION_CENTER#></option>
    </select>
   </div>
  </div>
@@ -69,10 +69,10 @@
   </label>
   <div class="col-lg-9">
    <select name="msg_fontsize" id="msg_fontsize" class="form-control">
-    <option value="1"[#if MSG_FONTSIZE="1"#] selected[#endif#]>Small</option>
-    <option value="0"[#if MSG_FONTSIZE="0"#] selected[#endif#]>Medium</option>
-    <option value="2"[#if MSG_FONTSIZE="2"#] selected[#endif#]>Large</option>
-    <option value="3"[#if MSG_FONTSIZE="3"#] selected[#endif#]>Max</option>
+    <option value="1"[#if MSG_FONTSIZE="1"#] selected[#endif#]><#LANG_ATV_SIZE_SMALL#></option>
+    <option value="0"[#if MSG_FONTSIZE="0"#] selected[#endif#]><#LANG_ATV_SIZE_MEDIUM#></option>
+    <option value="2"[#if MSG_FONTSIZE="2"#] selected[#endif#]><#LANG_ATV_SIZE_LARGE#></option>
+    <option value="3"[#if MSG_FONTSIZE="3"#] selected[#endif#]><#LANG_ATV_SIZE_MAX#></option>
    </select>
   </div>
  </div>
@@ -82,15 +82,15 @@
   </label>
   <div class="col-lg-9">
    <select name="msg_bkgcolor" id="msg_bkgcolor" class="form-control">
-    <option value="#607d8b"[#if MSG_BKGCOLOR="#607d8b"#] selected[#endif#] style="background-color:#607d8b">Grey</option>
-    <option value="#000000"[#if MSG_BKGCOLOR="#000000"#] selected[#endif#] style="background-color:#000000">Black</option>
-    <option value="#303F9F"[#if MSG_BKGCOLOR="#303F9F"#] selected[#endif#] style="background-color:#303F9F">Indigo</option>
-    <option value="#4CAF50"[#if MSG_BKGCOLOR="#4CAF50"#] selected[#endif#] style="background-color:#4CAF50">Green</option>
-    <option value="#F44336"[#if MSG_BKGCOLOR="#F44336"#] selected[#endif#] style="background-color:#F44336">Red</option>
-    <option value="#00BCD4"[#if MSG_BKGCOLOR="#00BCD4"#] selected[#endif#] style="background-color:#00BCD4">Cyan</option>
-    <option value="#009688"[#if MSG_BKGCOLOR="#009688"#] selected[#endif#] style="background-color:#009688">Teal</option>
-    <option value="#FFC107"[#if MSG_BKGCOLOR="#FFC107"#] selected[#endif#] style="background-color:#FFC107">Amber</option>
-    <option value="#E91E63"[#if MSG_BKGCOLOR="#E91E63"#] selected[#endif#] style="background-color:#E91E63">Pink</option>
+    <option value="#607d8b"[#if MSG_BKGCOLOR="#607d8b"#] selected[#endif#] style="background-color:#607d8b"><#LANG_ATV_COLOR_GREY#></option>
+    <option value="#000000"[#if MSG_BKGCOLOR="#000000"#] selected[#endif#] style="background-color:#000000"><#LANG_ATV_COLOR_BLACK#></option>
+    <option value="#303F9F"[#if MSG_BKGCOLOR="#303F9F"#] selected[#endif#] style="background-color:#303F9F"><#LANG_ATV_COLOR_INDIGO#></option>
+    <option value="#4CAF50"[#if MSG_BKGCOLOR="#4CAF50"#] selected[#endif#] style="background-color:#4CAF50"><#LANG_ATV_COLOR_GREEN#></option>
+    <option value="#F44336"[#if MSG_BKGCOLOR="#F44336"#] selected[#endif#] style="background-color:#F44336"><#LANG_ATV_COLOR_RED#></option>
+    <option value="#00BCD4"[#if MSG_BKGCOLOR="#00BCD4"#] selected[#endif#] style="background-color:#00BCD4"><#LANG_ATV_COLOR_CYAN#></option>
+    <option value="#009688"[#if MSG_BKGCOLOR="#009688"#] selected[#endif#] style="background-color:#009688"><#LANG_ATV_COLOR_TEAL#></option>
+    <option value="#FFC107"[#if MSG_BKGCOLOR="#FFC107"#] selected[#endif#] style="background-color:#FFC107"><#LANG_ATV_COLOR_AMBER#></option>
+    <option value="#E91E63"[#if MSG_BKGCOLOR="#E91E63"#] selected[#endif#] style="background-color:#E91E63"><#LANG_ATV_COLOR_PINK#></option>
    </select>
 
   </div>
@@ -98,11 +98,11 @@
 
  <div class="form-group">
   <label for="msg_transparency" class="col-lg-3 control-label">
-   Transparency:
+   <#LANG_ATV_TRANSPARENCY#>:
   </label>
   <div class="col-lg-9">
    <select name="msg_transparency" id="msg_transparency" class="form-control">
-    <option value="0"[#if MSG_TRANSPARENCY="0"#] selected[#endif#]>Default</option>
+    <option value="0"[#if MSG_TRANSPARENCY="0"#] selected[#endif#]><#LANG_ATV_TRANSPARENCY_DEFAULT#></option>
     <option value="1"[#if MSG_TRANSPARENCY="1"#] selected[#endif#]>0</option>
     <option value="2"[#if MSG_TRANSPARENCY="2"#] selected[#endif#]>25&percnt;</option>
     <option value="3"[#if MSG_TRANSPARENCY="3"#] selected[#endif#]>50&percnt;</option>
@@ -118,9 +118,9 @@
 <div class="form-group">
  <div class="col-lg-offset-3 col-lg-9">
  [#if ID!=""#]
- <button type="submit" name="subm" value="Submit" class="btn btn-primary"><#LANG_SUBMIT#></button>
+ <button type="submit" name="subm" value="<#LANG_SUBMIT#>" class="btn btn-primary"><#LANG_SUBMIT#></button>
  [#else ID#]
- <button type="submit" name="subm" value="Add" class="btn btn-primary"><#LANG_ADD#></button>
+ <button type="submit" name="subm" value="<#LANG_ADD#>" class="btn btn-primary"><#LANG_ADD#></button>
  [#endif ID#]
  <a href="?" class="btn btn-default "><#LANG_CANCEL#></a>
 <input type="hidden" name="id" value="<#ID#>">
